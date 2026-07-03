@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Devansh Sachdeva 👋
 
-<!--
-**devansh-sachdeva/devansh-sachdeva** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 3rd Year CSE Student @ Chitkara University
+💻 Full Stack Developer | Java | DSA
+📍 Chandigarh, India
+🚀 Open to Internships
 
-Here are some ideas to get you started:
+## 🛠️ Tech Stack
+- **Languages:** JavaScript, Java, HTML, CSS
+- **Backend:** Node.js, Express.js
+- **Database:** MongoDB, Mongoose
+- **CS:** Data Structures & Algorithms (Java)
+- **Tools:** Git, GitHub, VS Code
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Projects
+- 🔗 Resume Builder — PDF generation web app
+- 🔗 Complaint Management System — Role based full stack app
+- 🔗 Job Tracker — Solo project (In Progress)
+
+## 📊 DSA
+Solved problems on Stacks, Queues, LinkedList,
+HashMap, BST in Java
+
+## 📩 Let's Connect
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=flat&logo=linkedin)](https://linkedin.com/in/devansh-sachdeva)
